@@ -1,0 +1,33 @@
+{
+  "appName": "HealthReason",
+  "tagline": "Your Global Healthcare Reasoning Partner",
+  "mission": "Help users reason through health decisions with complete privacy and on-device AI processing",
+  "description": "Global healthcare reasoning engine powered by Gemma 4 E2B. Reason through medical decisions, understand healthcare processes, and organize health information with 100% privacy.",
+  "features": [
+    "Healthcare reasoning and decision support",
+    "Medical decision guidance",
+    "Multi-turn healthcare conversation",
+    "Document understanding and analysis",
+    "Healthcare process navigation",
+    "Offline-first architecture"
+  ],
+  "poweredBy": "Gemma 4 E2B + LiteRT-LM Agent Skills framework",
+  "privacy": {
+    "type": "100% On-Device",
+    "description": "Zero cloud data, zero internet required",
+    "guarantees": [
+      "All processing happens locally",
+      "No data sent to external servers",
+      "Complete conversation privacy",
+      "Fully encrypted"
+    ]
+  },
+  "branding": {
+    "primaryColor": "#6B73FF",
+    "secondaryColor": "#2E96FF",
+    "accentColor": "#0ea5e9",
+    "darkBackground": "#0F172A"
+  },
+  "version": "1.0.0",
+  "disclaimer": "HealthReason is not a substitute for professional medical care. Always consult with your healthcare provider."
+}

@@ -1,0 +1,59 @@
+CURRENT MEDICATIONS - Patient: Robert Johnson
+
+Date Updated: August 1, 2026
+Last Reviewed by: Dr. Sarah Chen, MD
+
+=== CHRONIC MEDICATIONS ===
+
+1. Metformin 1000mg
+   - Indication: Type 2 Diabetes
+   - Dosage: 1000mg twice daily with meals
+   - Started: March 2020
+   - Refills: 3 remaining
+
+2. Ibuprofen 400mg
+   - Indication: Arthritis pain, general pain relief
+   - Dosage: 400mg as needed, up to 3 times daily
+   - Started: Over-the-counter, June 2024
+   - Notes: Use for joint pain
+
+3. Aspirin 81mg
+   - Indication: Heart health, blood clot prevention
+   - Dosage: 81mg once daily in morning
+   - Started: January 2022
+   - Notes: Low-dose for cardiovascular protection
+
+4. Lisinopril 20mg
+   - Indication: Hypertension (high blood pressure)
+   - Dosage: 20mg once daily in evening
+   - Started: February 2020
+   - Notes: Blood pressure controlled
+
+5. Atorvastatin 40mg
+   - Indication: High cholesterol
+   - Dosage: 40mg once daily at bedtime
+   - Started: May 2019
+   - Notes: Last lipid panel was good
+
+6. Vitamin D 2000 IU
+   - Indication: Vitamin D supplementation
+   - Dosage: 2000 IU once daily
+   - Started: September 2023
+   - Notes: Over-the-counter supplement
+
+7. Calcium Carbonate 500mg
+   - Indication: Bone health
+   - Dosage: 500mg twice daily with food
+   - Started: December 2023
+   - Notes: Take with Vitamin D for better absorption
+
+=== ALLERGIES ===
+- Penicillin (rash)
+- Sulfa drugs (not documented)
+
+=== NOTES ===
+Patient reports good medication adherence. Refills on schedule. No new symptoms reported.
+
+Last Update: August 1, 2026
+Next Review: November 1, 2026
+Pharmacy: CVS Pharmacy, Downtown Location

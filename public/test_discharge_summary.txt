@@ -1,0 +1,65 @@
+DISCHARGE SUMMARY
+
+Date of Admission: July 28, 2026
+Date of Discharge: August 1, 2026
+Patient Name: John Doe
+Date of Birth: January 15, 1975
+Medical Record Number: 12345678
+
+DISCHARGE DIAGNOSES:
+Primary Diagnosis: Acute Pneumonia
+Secondary Diagnoses:
+- Hypertension (controlled)
+- Type 2 Diabetes Mellitus
+
+PROCEDURES PERFORMED:
+- Chest X-ray (July 28) - confirmed pneumonia
+- Blood cultures (negative)
+
+HOSPITAL COURSE:
+Patient admitted with fever, cough, and shortness of breath. Treated with antibiotics and supportive care. Symptoms improved significantly. Oxygen saturation now normal. Patient ambulating without difficulty.
+
+MEDICATIONS AT DISCHARGE:
+1. Azithromycin 500mg orally once daily for 5 days (complete course)
+2. Albuterol inhaler 2 puffs as needed for cough
+3. Lisinopril 10mg orally once daily (continue current dose)
+4. Metformin 1000mg orally twice daily (continue current dose)
+
+FOLLOW-UP APPOINTMENTS:
+1. Primary Care Physician: 1 week
+2. Pulmonologist: 2 weeks (if persistent symptoms)
+
+FOLLOW-UP TESTING:
+- Chest X-ray if symptoms worsen or persist beyond 10 days
+
+ACTIVITY:
+- Resume normal activities as tolerated
+- Avoid strenuous exercise for 1 week
+
+DIET:
+- Regular diet, adequate hydration
+
+RESTRICTIONS:
+- Avoid smoking
+- Avoid alcohol while taking azithromycin
+
+WARNING SIGNS - SEEK IMMEDIATE MEDICAL ATTENTION IF:
+- Worsening cough
+- Increased shortness of breath
+- Fever greater than 101.5°F (38.6°C)
+- Chest pain
+- Coughing up blood
+- Difficulty speaking or altered mental status
+
+ADDITIONAL INSTRUCTIONS:
+- Take all medications as prescribed
+- Complete the full course of antibiotics (do not stop early)
+- Stay hydrated by drinking plenty of water
+- Use humidifier to ease cough
+- Report any new or worsening symptoms to PCP
+
+Discharge Notes:
+Patient and family counseled on medication adherence and warning signs. Patient verbalizes understanding. Appears well at time of discharge.
+
+Discharged by: Dr. Elizabeth Martinez, MD
+Attending Physician: Internal Medicine

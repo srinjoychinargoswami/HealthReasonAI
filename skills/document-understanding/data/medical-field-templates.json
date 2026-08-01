@@ -1,0 +1,79 @@
+{
+  "discharge_summary": {
+    "fields": [
+      "patient_name",
+      "admission_date",
+      "discharge_date",
+      "primary_diagnosis",
+      "secondary_diagnoses",
+      "procedures_performed",
+      "medications_prescribed",
+      "follow_up_appointments",
+      "restrictions",
+      "warning_signs"
+    ]
+  },
+  "lab_results": {
+    "fields": [
+      "test_name",
+      "result_value",
+      "reference_range",
+      "abnormal_flag",
+      "interpretation"
+    ]
+  },
+  "imaging_report": {
+    "fields": [
+      "imaging_type",
+      "body_part",
+      "findings",
+      "impression",
+      "recommendations"
+    ]
+  },
+  "common_abbreviations": {
+    "eGFR": "estimated glomerular filtration rate - kidney function measure",
+    "BNP": "B-type natriuretic peptide - heart stress marker",
+    "TSH": "thyroid stimulating hormone - thyroid function",
+    "CBC": "complete blood count - red cells, white cells, platelets",
+    "BMP": "basic metabolic panel - electrolytes, kidney function, glucose",
+    "HTN": "hypertension - high blood pressure",
+    "DM": "diabetes mellitus - blood sugar disease",
+    "COPD": "chronic obstructive pulmonary disease - chronic lung disease",
+    "CAD": "coronary artery disease - heart disease",
+    "CVA": "cerebrovascular accident - stroke",
+    "MI": "myocardial infarction - heart attack",
+    "BP": "blood pressure",
+    "HR": "heart rate",
+    "RR": "respiratory rate",
+    "O2 sat": "oxygen saturation",
+    "mg": "milligram - unit of medication dose",
+    "mL": "milliliter - unit of volume",
+    "IV": "intravenous - into vein",
+    "PO": "per os - by mouth",
+    "NPO": "nothing by mouth",
+    "QID": "four times daily",
+    "TID": "three times daily",
+    "BID": "twice daily",
+    "OD": "once daily",
+    "PRN": "as needed"
+  },
+  "lab_value_interpretations": {
+    "normal_high": "Result is above normal range - may require attention",
+    "normal_low": "Result is below normal range - may require attention",
+    "critical_high": "Result is dangerously high - requires immediate attention",
+    "critical_low": "Result is dangerously low - requires immediate attention"
+  },
+  "document_types": [
+    "Discharge Summary",
+    "Laboratory Results",
+    "Imaging Report",
+    "Pathology Report",
+    "Progress Note",
+    "Consultation Note",
+    "Surgical Report",
+    "Physical Therapy Report",
+    "Prescription",
+    "Medical Record Summary"
+  ]
+}

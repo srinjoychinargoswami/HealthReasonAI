@@ -1,0 +1,126 @@
+{
+  "care_levels": [
+    {
+      "level": "Self-Care",
+      "examples": ["Over-the-counter medication", "Rest", "Hydration", "Home remedies"],
+      "when": "Minor cold, mild headache, small cuts, tension",
+      "typical_cost": "$0-50",
+      "time_to_access": "Immediate"
+    },
+    {
+      "level": "Telehealth/Virtual",
+      "examples": ["Video visit", "Phone consultation", "Chat with provider"],
+      "when": "Non-urgent but need professional advice, minor illness",
+      "typical_cost": "$30-100",
+      "time_to_access": "1-4 hours"
+    },
+    {
+      "level": "Urgent Care",
+      "examples": ["Walk-in clinic", "Minute clinic", "Urgent care center"],
+      "when": "Moderate symptoms needing same-day evaluation",
+      "typical_cost": "$50-200",
+      "time_to_access": "Same day, short wait"
+    },
+    {
+      "level": "Primary Care",
+      "examples": ["Family medicine doctor", "Internal medicine", "General practitioner"],
+      "when": "Routine health maintenance, chronic disease management",
+      "typical_cost": "$100-300 per visit",
+      "time_to_access": "1-2 weeks scheduled"
+    },
+    {
+      "level": "Specialty Care",
+      "examples": ["Cardiologist", "Dermatologist", "Gastroenterologist"],
+      "when": "Condition requires expert evaluation, referral needed",
+      "typical_cost": "$150-500+ per visit",
+      "time_to_access": "2-4 weeks"
+    },
+    {
+      "level": "Emergency Department",
+      "examples": ["Emergency room (ER)", "Emergency department"],
+      "when": "Severe, life-threatening, potentially dangerous symptoms",
+      "typical_cost": "$500-5000+",
+      "time_to_access": "Immediate"
+    }
+  ],
+  "regions": {
+    "usa": {
+      "healthcare_system": "Insurance-based, mixed private/public",
+      "insurance_required": true,
+      "common_costs": "Varies widely by insurance and provider",
+      "language": "English primary, Spanish widely available",
+      "notes": "Most common in developed areas; out-of-pocket can be expensive"
+    },
+    "mexico": {
+      "healthcare_system": "Mixed public/private, pharmacist-accessible",
+      "insurance_required": false,
+      "common_costs": "50-70% less than USA",
+      "language": "Spanish, some English in tourist areas",
+      "notes": "Pharmacists can sell many medications without prescription; public system available"
+    },
+    "europe": {
+      "healthcare_system": "Universal healthcare (varies by country)",
+      "insurance_required": "Varies by country",
+      "common_costs": "Often covered by national system",
+      "language": "Local language, some English",
+      "notes": "Generally lower costs; may require residency or visa status"
+    },
+    "canada": {
+      "healthcare_system": "Universal public healthcare",
+      "insurance_required": false,
+      "common_costs": "Covered by system; some out-of-pocket for specialty",
+      "language": "English and French",
+      "notes": "Free primary care; wait times for specialty can be longer"
+    },
+    "developing_nations": {
+      "healthcare_system": "Varies widely; often pharmacy-based",
+      "insurance_required": false,
+      "common_costs": "Low in most cases",
+      "language": "Local language",
+      "notes": "Quality and availability vary; pharmacies often primary access point"
+    }
+  },
+  "international_resources": {
+    "emergency_numbers": {
+      "usa": "911",
+      "mexico": "911",
+      "europe": "112",
+      "canada": "911",
+      "uk": "999",
+      "australia": "000"
+    },
+    "telehealth_global": [
+      "Teladoc",
+      "Doctor on Demand",
+      "Amwell",
+      "MDLive",
+      "Babylon Health"
+    ]
+  },
+  "decision_factors": [
+    {
+      "factor": "Symptom severity",
+      "impact": "Determines appropriate care level"
+    },
+    {
+      "factor": "Insurance coverage",
+      "impact": "Affects cost and access in USA"
+    },
+    {
+      "factor": "Geographic location",
+      "impact": "Determines available resources"
+    },
+    {
+      "factor": "Time sensitivity",
+      "impact": "Emergency vs scheduled appointment"
+    },
+    {
+      "factor": "Cost constraints",
+      "impact": "May necessitate lower-cost options"
+    },
+    {
+      "factor": "Language ability",
+      "impact": "May need interpreter services"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "interactions": [
+    {
+      "drug1": "Metformin",
+      "drug2": "Ibuprofen",
+      "severity": "moderate",
+      "type": "pharmacokinetic",
+      "mechanism": "NSAIDs reduce kidney function, increasing metformin accumulation. Risk of lactic acidosis.",
+      "recommendation": "Monitor kidney function; consider acetaminophen alternative",
+      "evidence": "Well-established; FDA black box warning"
+    },
+    {
+      "drug1": "Aspirin",
+      "drug2": "Ibuprofen",
+      "severity": "major",
+      "type": "pharmacodynamic",
+      "mechanism": "Both are anticoagulants. Combined use increases GI bleeding risk.",
+      "recommendation": "Avoid combination. Use one NSAID OR aspirin, not both.",
+      "evidence": "High-quality evidence; significant GI bleed risk"
+    },
+    {
+      "drug1": "Metformin",
+      "drug2": "Aspirin",
+      "severity": "minor",
+      "type": "pharmacokinetic",
+      "mechanism": "Minimal interaction; both generally safe together.",
+      "recommendation": "No action needed; monitor normally",
+      "evidence": "Minimal clinical significance"
+    },
+    {
+      "drug1": "Lisinopril",
+      "drug2": "Ibuprofen",
+      "severity": "moderate",
+      "type": "pharmacokinetic",
+      "mechanism": "NSAIDs reduce effectiveness of ACE inhibitors; increase hyperkalemia risk.",
+      "recommendation": "Use acetaminophen; if NSAID needed, monitor potassium levels",
+      "evidence": "Well-documented; increased adverse events"
+    },
+    {
+      "drug1": "Warfarin",
+      "drug2": "Aspirin",
+      "severity": "major",
+      "type": "pharmacodynamic",
+      "mechanism": "Synergistic anticoagulation effect. Major bleeding risk.",
+      "recommendation": "Avoid unless specifically prescribed together by doctor",
+      "evidence": "Highest risk; significant bleeding potential"
+    },
+    {
+      "drug1": "Vitamin D",
+      "drug2": "Calcium",
+      "severity": "minor",
+      "type": "pharmacodynamic",
+      "mechanism": "Vitamin D enhances calcium absorption - this is actually beneficial.",
+      "recommendation": "Safe to take together; this combination is recommended",
+      "evidence": "Well-established; therapeutic benefit"
+    },
+    {
+      "drug1": "Metformin",
+      "drug2": "Vitamin D",
+      "severity": "minor",
+      "type": "pharmacokinetic",
+      "mechanism": "No significant interaction; safe to combine.",
+      "recommendation": "No action needed; monitor normally",
+      "evidence": "Minimal clinical significance"
+    }
+  ],
+  "note": "This is a sample database. In production, use comprehensive pharmacology references like Micromedex or UpToDate."
+}

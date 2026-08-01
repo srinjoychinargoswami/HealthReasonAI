@@ -1,0 +1,110 @@
+{
+  "red_flags": [
+    {
+      "symptom": "chest pain",
+      "characteristics": "pressure, heaviness, radiating to arm or jaw",
+      "urgency": "EMERGENCY",
+      "action": "Call 911 immediately"
+    },
+    {
+      "symptom": "shortness of breath",
+      "characteristics": "severe, at rest, with chest pain",
+      "urgency": "EMERGENCY",
+      "action": "Call 911 immediately"
+    },
+    {
+      "symptom": "loss of consciousness",
+      "characteristics": "any fainting",
+      "urgency": "EMERGENCY",
+      "action": "Call 911 immediately"
+    },
+    {
+      "symptom": "severe bleeding",
+      "characteristics": "uncontrolled, large volume",
+      "urgency": "EMERGENCY",
+      "action": "Call 911 immediately"
+    },
+    {
+      "symptom": "difficulty breathing",
+      "characteristics": "unable to speak, gasping for air",
+      "urgency": "EMERGENCY",
+      "action": "Call 911 immediately"
+    },
+    {
+      "symptom": "severe allergic reaction",
+      "characteristics": "difficulty breathing, throat swelling",
+      "urgency": "EMERGENCY",
+      "action": "Call 911 immediately - may need epinephrine"
+    }
+  ],
+  "orange_flags": [
+    {
+      "symptom": "chest pain",
+      "characteristics": "sharp, reproducible with touch",
+      "urgency": "URGENT",
+      "action": "Seek urgent care same day"
+    },
+    {
+      "symptom": "high fever",
+      "characteristics": "greater than 103°F (39.4°C)",
+      "urgency": "URGENT",
+      "action": "Seek urgent care same day"
+    },
+    {
+      "symptom": "severe headache",
+      "characteristics": "worst of life, with fever and neck stiffness",
+      "urgency": "URGENT",
+      "action": "Seek urgent care same day - possible meningitis"
+    },
+    {
+      "symptom": "abdominal pain",
+      "characteristics": "severe, persistent, with vomiting",
+      "urgency": "URGENT",
+      "action": "Seek urgent care or ER same day"
+    },
+    {
+      "symptom": "confusion",
+      "characteristics": "acute onset, disoriented",
+      "urgency": "URGENT",
+      "action": "Seek urgent care or ER same day"
+    },
+    {
+      "symptom": "moderate breathing difficulty",
+      "characteristics": "short of breath with minimal exertion",
+      "urgency": "URGENT",
+      "action": "Seek urgent care or ER same day"
+    }
+  ],
+  "yellow_flags": [
+    {
+      "symptom": "mild headache",
+      "characteristics": "tension-type, responsive to acetaminophen",
+      "urgency": "ROUTINE",
+      "action": "Can wait for appointment"
+    },
+    {
+      "symptom": "cough",
+      "characteristics": "mild, no fever, no shortness of breath",
+      "urgency": "ROUTINE",
+      "action": "Can wait for appointment"
+    },
+    {
+      "symptom": "sore throat",
+      "characteristics": "mild to moderate, no fever, no difficulty swallowing",
+      "urgency": "ROUTINE",
+      "action": "Can wait for appointment or use urgent care"
+    },
+    {
+      "symptom": "rash",
+      "characteristics": "localized, not spreading, no fever",
+      "urgency": "ROUTINE",
+      "action": "Can schedule appointment"
+    },
+    {
+      "symptom": "mild body aches",
+      "characteristics": "responds to over-the-counter pain relief",
+      "urgency": "ROUTINE",
+      "action": "Can wait for appointment"
+    }
+  ]
+}
